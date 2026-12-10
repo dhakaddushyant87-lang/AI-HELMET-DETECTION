@@ -3,3 +3,4 @@ numpy
 ultralytics
 streamlit
 pandas
+streamlit-webrtc
